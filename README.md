@@ -1,4 +1,4 @@
-# Raish Anwar — AI Automation, Data & Web Tools Developer
+# Raish Anwar — AI Automation & Data
 
 I ship working systems in public, with the tests to prove it. Based in Bhopal, India, working worldwide.
 
