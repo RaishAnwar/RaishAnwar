@@ -1,8 +1,8 @@
-# Raish Anwar — AI Automation & Solana Analytics Developer
+# Raish Anwar — AI Automation, Data & Web Tools Developer
 
 I ship working systems in public, with the tests to prove it. Based in Bhopal, India, working worldwide.
 
-## Live Web3 proof
+## Live proof
 
 **[Solana Narrative Radar](https://raishanwar.github.io/solana-narrative-radar/)** — live analytics on where money is rotating across the top 250 Solana-ecosystem tokens, refreshed every 60 seconds from CoinGecko data. Sector rotation leaderboard, share-vs-momentum bubble map, and a **Narrative Shift** insight layer that explains in plain English which sector is leading, which coin is driving it, and whether Solana is leading or lagging its global sector. Stablecoins/wrapped/tokenized stocks excluded so the signal isn't drowned; if the API fails, the page shows an honest error, never invented numbers.
 
